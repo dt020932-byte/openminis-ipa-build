@@ -1,4 +1,6 @@
 name: Build OpenMinis IPA
+permissions:
+  contents: write
 on:
   push:
     paths:
@@ -62,3 +64,12 @@ jobs:
         with:
           name: OpenMinis-unsigned-ipa
           path: OpenMinis-unsigned.ipa
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="build-$(date +%Y%m%d-%H%M)"
+          gh release create "$TAG" OpenMinis-unsigned.ipa \
+            --repo "${{ github.repository }}" \
+            --title "OpenMinis 未签名 IPA（$TAG）" \
+            --notes "从 OpenMinis 官方源码用 GitHub Actions 编译的未签名 IPA，自己签名安装。不放心可 Fork 本仓库自行编译，脚本已提供。"
