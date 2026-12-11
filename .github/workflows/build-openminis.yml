@@ -21,7 +21,9 @@ jobs:
           xcodebuild -version
       - name: Install build tools
         run: |
-          brew install ninja llvm libarchive pkg-config || true
+          brew install ninja llvm lld libarchive pkg-config
+          sudo ln -sf "$(brew --prefix lld)/bin/ld.lld" "$(brew --prefix llvm)/bin/ld.lld"
+          ld.lld --version || "$(brew --prefix lld)/bin/ld.lld" --version
           pip3 install --break-system-packages meson || pip3 install meson
       - name: Setup Go
         uses: actions/setup-go@v5
