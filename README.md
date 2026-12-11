@@ -2,6 +2,9 @@
 
 用 GitHub Actions 在云端 Mac 上，从 [OpenMinis](https://github.com/OpenMinis/OpenMinis) 官方源码编译出**未签名 IPA**，自己签名安装。
 
+
+![OpenMinis 界面](https://raw.githubusercontent.com/OpenMinis/OpenMinis/main/assets/screenshots.png)
+
 ## 这是什么
 
 OpenMinis 是一款能在 iPhone 本地运行的 AI 助手应用，支持接入各种大模型 API，在手机上直接对话、跑工具、处理文件。
