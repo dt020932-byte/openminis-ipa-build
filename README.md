@@ -12,11 +12,19 @@ OpenMinis 已从 App Store 下架（下架前最后一个正式版 1.16），官
 
 ## 怎么用
 
+### 方式一：直接下载编译好的包
+
+打开本仓库右侧的 **Releases**，下载最新版的 `OpenMinis-unsigned.ipa`，用你自己的方式签名安装，比如 AltStore、SideStore、爱思助手，或者自己的开发者证书。
+
+### 方式二：不放心就自行编译
+
+编译脚本已经提供在本仓库里，自己编出来的最放心：
+
 1. **Fork 这个仓库**到你自己的 GitHub 账号。
 2. 打开你 Fork 后的仓库，点顶部的 **Actions** 标签。
 3. 左边选 **Build OpenMinis IPA**，右边点 **Run workflow** 开始编译。
 4. 等大约 30 分钟，编译完成后点进这次运行记录，拉到最下面 **Artifacts**，下载 **OpenMinis-unsigned-ipa**。
-5. 解压得到 `OpenMinis-unsigned.ipa`，用你自己的方式签名安装，比如 AltStore、SideStore、爱思助手，或者自己的开发者证书。
+5. 解压得到 `OpenMinis-unsigned.ipa`，自己签名安装。
 
 ## 说明
 
